@@ -40,10 +40,12 @@ A small open-source sentence-transformer is sufficient for this small English co
 
 ### ChromaDB
 -The corpus is only ten short policy documents, so a local persistent vector store is enough. it also store metadata, do similarity search. A managed vector database would add operational complexity without a demonstrated benefit for this assessment.
+
 -No need for credentials, server deployment, and cloud infrastructure.
 
 ### Structured Prompting
 -Organize the prompt into clearly defined sections giving: Role, Rules, Task, Context, Question.
+
 -This is extremely useful for RAG because it makes your prompt easier to mantain and modifey.
 
 ### BM25 + dense retrieval
@@ -51,6 +53,7 @@ HR policies contain both semantic concepts and exact terms like "30 calendar day
 
 ### Reciprocal Rank Fusion
 -Dense and BM25 scores are on different scales, so raw score averaging is not appropriate without calibration. RRF combines rankings rather than assuming comparable score distributions.
+
 -For example: Dense score = 0.81  BM25 score = 7.42    You shouldn't simply do: 0.81 + 7.42
 Instead I use: RRF score = 1 / (k + rank)
 
