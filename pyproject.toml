@@ -1,0 +1,8 @@
+[project]
+name = "hr-policy-rag"
+version = "1.0.0"
+description = "Evidence-grounded HR policy RAG chatbot"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
