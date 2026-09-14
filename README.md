@@ -98,7 +98,7 @@ uvicorn backend.main:app --reload
 Then call:
 
 ```text
-POST http://localhost:8000/ingest
+http://localhost:8000/docs?utm_source=chatgpt.com
 ```
 
 The first embedding-model run downloads `BAAI/bge-small-en-v1.5` automatically. Model weights are not committed to the repository. The default Groq generation model is `openai/gpt-oss-20b`; the model is configurable through `LLM_MODEL`.
