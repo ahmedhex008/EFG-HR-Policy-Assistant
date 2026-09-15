@@ -195,3 +195,7 @@ For generation, review each answer for:
 ## AI assistance 
 
 AI assistance was used for implementation planning, code drafting/review, and documentation structure. The source documents, requirements, retrieval design decisions, evaluation criteria.(Using Chatgpt)
+
+## screenshots for the chatbot
+
+![alt text](image.png)
