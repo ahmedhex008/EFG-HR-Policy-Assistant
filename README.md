@@ -196,10 +196,10 @@ For generation, review each answer for:
 
 AI assistance was used for implementation planning, code drafting/review, and documentation structure. The source documents, requirements, retrieval design decisions, evaluation criteria.(Using Chatgpt)
 
-t ## screenshots for the chatbot
+## screenshots for the chatbot
 
-![HR Policy assistant](chatbot generation test\Working1.png)
+![Testing work 1](<chatbot generation test/Working1.png>)
 
-![HR Policy assistant](chatbot generation test\Working2.png)
+![Testing work 2](<chatbot generation test/Working2.png>)
 
-![HR Policy assistant](chatbot generation test\\Hallucinate1.png)
+![Hallucination Test](<chatbot generation test/Hallucinate1.png>)
